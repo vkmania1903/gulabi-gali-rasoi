@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gulabi Gali Rasoi | Old Delhi kitchen in Chandni Chowk</title>
+<meta name="description" content="Gulabi Gali Rasoi serves slow-cooked Old Delhi food in a restored haveli in Chandni Chowk. See the menu and reserve a table.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M15 100V45a35 35 0 0 1 70 0v55z' fill='%23C9265F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Yatra+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">Gulabi Gali Rasoi</a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#menu">Menu</a>
+    <a href="#story">Our haveli</a>
+    <a href="#reserve" class="pill">Reserve a table</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="small">Chandni Chowk, Old Delhi · Open daily, 12 pm to 11:30 pm</p>
+      <h1>Old Delhi, served slow.</h1>
+      <p class="lead">Kebabs over coal, dal that simmers overnight and chaat from a family recipe, all in a 110-year-old haveli behind the Gali Gulabi lane.</p>
+      <p><a class="btn" href="#menu">See the menu</a> <a class="btn ghost" href="#reserve">Reserve a table</a></p>
+    </div>
+    <div class="arch" aria-live="polite">
+      <h2>Aaj kya mood hai?</h2>
+      <p class="small">Pick a mood and we will pick your dish.</p>
+      <div class="moods" role="group" aria-label="Choose a mood">
+        <button data-mood="teekha">Teekha</button>
+        <button data-mood="meetha">Meetha</button>
+        <button data-mood="halka">Halka</button>
+        <button data-mood="bharpet">Bharpet</button>
+      </div>
+      <div class="pick" id="pick"><p>Your dish will appear here.</p></div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>The menu</h2>
+    <div class="controls">
+      <div class="tabs" id="tabs" role="group" aria-label="Menu sections"></div>
+      <label class="veg"><input type="checkbox" id="vegOnly"> Vegetarian only</label>
+    </div>
+    <ul class="dishes" id="dishes"></ul>
+    <p class="small">Prices are in rupees and include GST. Tell us about any allergy before you order.</p>
+  </section>
+
+  <section id="story" class="story">
+    <div>
+      <h2>A haveli with a kitchen at its heart</h2>
+      <p>Gulabi Gali Rasoi opened in 2009 in the courtyard of a haveli that once belonged to a family of cloth merchants. The jharokhas are original. So is the clay tandoor in the corner, fired every afternoon at three.</p>
+      <p>Chef Shabnam Qureshi learnt the menu from her grandmother and her grandmother's cook. Spices are ground in-house each week, and the nihari goes on the flame at 2 am for dinner the next day.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Since</dt><dd>2009</dd></div>
+      <div><dt>Nihari cooking time</dt><dd>14 hours</dd></div>
+      <div><dt>Seats</dt><dd>56 across two courtyards</dd></div>
+    </dl>
+  </section>
+
+  <section id="reserve" class="reserve">
+    <div class="visit">
+      <h2>Reserve a table</h2>
+      <p>14, Gali Gulabi, Chandni Chowk, Delhi 110006<br>Nearest metro: Chandni Chowk (Yellow Line), 6 minutes on foot.</p>
+      <p>Open daily, 12 pm to 11:30 pm.<br>Call: <a href="tel:+919810000000">+91 98100 00000</a></p>
+      <p class="small">Parties of 9 or more: please call us.</p>
+    </div>
+    <form id="form" novalidate>
+      <label>Your name<input id="name" autocomplete="name" required></label>
+      <label>Mobile number<input id="phone" inputmode="numeric" autocomplete="tel-national" placeholder="10 digits" required></label>
+      <div class="row">
+        <label>Date<input id="date" type="date" required></label>
+        <label>Time<select id="time" required></select></label>
+        <label>Guests<select id="guests"></select></label>
+      </div>
+      <p class="error" id="error" role="alert"></p>
+      <button class="btn" type="submit">Request this table</button>
+      <div class="done" id="done" hidden tabindex="-1"></div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>Gulabi Gali Rasoi, Chandni Chowk, Delhi. © <span id="year"></span></p>
+  <p class="small">Demo website. The restaurant, address and phone number are fictional.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
